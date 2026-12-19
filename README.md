@@ -1,5 +1,7 @@
 # Agent-Friendly Repo Structure Linter
 
+[![CI](https://github.com/nazaa-arch/agent-friendly-repo-linter/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/agent-friendly-repo-linter/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 A zero-dependency CLI linter that audits repository structure for **AI coding agent readiness** and generates concise, token-efficient **architecture maps** (`ARCHITECTURE_MAP.md` / JSON).
 
 ## Why This Exists
