@@ -1,6 +1,6 @@
 {
   "name": "agent-friendly-repo-linter",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "CLI linter auditing repository structure and generating concise architecture maps optimized for AI coding agents.",
   "type": "module",
   "bin": {
